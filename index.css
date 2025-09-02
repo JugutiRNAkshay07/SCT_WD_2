@@ -1,0 +1,193 @@
+:root {
+  --primary-bg: #102542;
+  --secondary-bg: #1b3358;
+  --accent: #2467a0;
+  --highlight: #3a7ca5;
+  --button: #1976d2;
+  --button-hover: #144a77;
+  --white: #ffffff;
+  --light: #d3e0ea;
+  --shadow: rgba(17, 39, 66, 0.07);
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    var(--primary-bg),
+    var(--secondary-bg) 100%
+  );
+  color: var(--white);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.container {
+  max-width: 430px;
+  background: var(--secondary-bg);
+  margin: 38px auto 0 auto;
+  border-radius: 22px;
+  padding: 22px 20px 14px 20px;
+  box-shadow: 0 6px 22px var(--shadow);
+}
+
+.task-title {
+  border: 2px solid var(--highlight);
+  padding: 6px 0;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  background: rgba(36, 103, 160, 0.14);
+  text-align: center;
+  font-size: 1.12em;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+}
+
+.app-title {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.icon {
+  width: 49px;
+  height: 49px;
+  filter: drop-shadow(1px 3px 7px #0d263b19);
+}
+
+.main-heading {
+  display: block;
+  font-size: 1.6em;
+  line-height: 1.19;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+}
+.sub-heading {
+  display: block;
+  font-size: 1em;
+  letter-spacing: 1.6px;
+  color: var(--highlight);
+  font-weight: 500;
+}
+
+.instructions {
+  background: linear-gradient(90deg, #193963c0 80%, #2467a0c0 100%);
+  border-radius: 8px;
+  padding: 10px 15px 12px 15px;
+  margin-bottom: 15px;
+  font-size: 1em;
+  box-shadow: 0 2px 8px var(--shadow);
+}
+
+.stopwatch-card {
+  background: var(--primary-bg);
+  border-radius: 14px;
+  box-shadow: 0 2px 20px #123a5338;
+  padding: 18px 14px 10px 14px;
+}
+
+#display {
+  font-size: 2.4em;
+  font-family: "Courier New", monospace;
+  background: #193963;
+  padding: 10px 0 10px 0;
+  border-radius: 7px;
+  box-shadow: 0 0px 6px #1b335898;
+  margin-bottom: 12px;
+  text-align: center;
+  letter-spacing: 1.7px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-evenly;
+  margin-bottom: 10px;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.buttons button {
+  flex: 1 0 100px;
+  padding: 10px 0px;
+  margin: 0 1px 8px 1px;
+  background: var(--button);
+  color: var(--white);
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 1.02em;
+  box-shadow: 0 2px 8px #15243e40;
+  cursor: pointer;
+  transition: background 0.18s, transform 0.15s;
+}
+
+.buttons button:hover,
+.buttons button:focus-visible {
+  background: var(--button-hover);
+  transform: translateY(-2px) scale(1.03);
+}
+
+#laps {
+  max-height: 120px;
+  overflow-y: auto;
+  list-style: none;
+  margin: 6px 0 0 0;
+  padding: 0;
+}
+
+#laps li {
+  background: #2467a0bb;
+  color: var(--light);
+  padding: 7px 13px;
+  margin-bottom: 7px;
+  border-radius: 7px;
+  font-size: 1em;
+  font-family: "Courier New", Courier, monospace;
+  box-shadow: 0 1px 6px #1976d230;
+}
+
+@media (max-width: 640px) {
+  .container {
+    max-width: 98vw;
+    padding: 8vw 3vw 7vw 3vw;
+    margin: 0.6em 0 0 0;
+  }
+
+  .stopwatch-card {
+    padding: 12px 3vw 8px 3vw;
+  }
+
+  #display {
+    font-size: 2.05em;
+  }
+
+  .app-title {
+    gap: 10px;
+    margin-bottom: 13px;
+  }
+
+  .main-heading {
+    font-size: 1.2em;
+  }
+
+  .sub-heading {
+    font-size: 0.97em;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  background: #22315780;
+}
+::-webkit-scrollbar-thumb {
+  background: #2467a0;
+  border-radius: 7px;
+}

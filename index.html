@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Stopwatch Web Application</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="task-title"></div>
+      <div class="app-title">
+        <img
+          src="https://img.icons8.com/ios-filled/50/ffffff/stopwatch.png"
+          alt="Stopwatch Icon"
+          class="icon"
+        />
+        <div>
+          <span class="main-heading">STOPWATCH</span>
+        </div>
+      </div>
+      <div class="instructions"></div>
+      <div class="stopwatch-card">
+        <div id="display">00:00:00.000</div>
+        <div class="buttons">
+          <button id="startBtn" onclick="startStopwatch()">Start</button>
+          <button id="pauseBtn" onclick="pauseStopwatch()">Pause</button>
+          <button id="resetBtn" onclick="resetStopwatch()">Reset</button>
+          <button id="lapBtn" onclick="lapStopwatch()">Lap</button>
+        </div>
+        <ul id="laps"></ul>
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
